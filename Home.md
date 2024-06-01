@@ -53,7 +53,7 @@ The Passport Management System is designed to manage the issuance and administra
 
 3. **Copy the `.env` file and configure your environment variables:**
    ```bash
-   cp .env.example .env
+   cp .env.main .env
    ```
 
 4. **Generate the application key:**
@@ -66,17 +66,12 @@ The Passport Management System is designed to manage the issuance and administra
    php artisan storage:link
    ```
 
-6. **Run the migrations:**
+6. **Import SQL:**
    ```bash
-   php artisan migrate
+	File: passport.sql 
    ```
 
-7. **Seed the database:**
-   ```bash
-   php artisan db:seed
-   ```
-
-8. **Start the development server:**
+7. **Start the development server:**
    ```bash
    php artisan serve
    ```
